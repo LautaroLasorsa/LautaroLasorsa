@@ -68,7 +68,7 @@ def icon(src: str, name: str) -> str:
     return f"""<img src="{src}" height="{alto}" alt="{name}" title="{name}"/>"""
 
 # Core & Existing Tech Badges (clean icon-only -original.svg Devicon)
-pandas = icon("https://go-skill-icons.vercel.app/api/icons?i=pandas", "Pandas")
+pandas = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg", "Pandas")
 numpy = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg", "NumPy")
 python = icon("https://skillicons.dev/icons?i=py", "Python")
 cpp = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg", "C++")
@@ -79,17 +79,17 @@ kotlin = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/
 matplotlib = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg", "Matplotlib")
 jupyter = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg", "Jupyter")
 tensorflow = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg", "TensorFlow")
-cuda = icon("https://go-skill-icons.vercel.app/api/icons?i=cuda", "CUDA")
+cuda = icon("https://api.iconify.design/vscode-icons/file-type-cuda.svg", "CUDA")
 latex = icon("https://skillicons.dev/icons?i=latex", "LaTeX")
 github_actions = icon("https://skillicons.dev/icons?i=githubactions", "GitHub Actions")
 pytorch = icon("https://skillicons.dev/icons?i=pytorch", "PyTorch")
-polars = icon("https://go-skill-icons.vercel.app/api/icons?i=polars", "Polars")
-sqlite = icon("https://go-skill-icons.vercel.app/api/icons?i=sqlite", "SQLite")
+polars = icon("https://cdn.simpleicons.org/polars", "Polars")
+sqlite = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg", "SQLite")
 docker = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg", "Docker")
 
 # Work Experience Tech Badges
 fastapi = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg", "FastAPI")
-langchain = icon("https://go-skill-icons.vercel.app/api/icons?i=langchain", "LangChain")
+langchain = icon("https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/langchain-color.png", "LangChain")
 langgraph = icon("https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/dark/langgraph-color.png", "LangGraph")
 sqlserver = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg", "Microsoft SQL Server")
 redis = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg", "Redis")
@@ -100,10 +100,10 @@ ruff = icon("https://cdn.simpleicons.org/ruff", "Ruff")
 plotly = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg", "Plotly")
 bigquery = icon("https://cdn.simpleicons.org/googlebigquery", "Google BigQuery")
 gcp = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg", "Google Cloud Platform")
-databricks = icon("https://go-skill-icons.vercel.app/api/icons?i=databricks", "Databricks")
+databricks = icon("https://cdn.simpleicons.org/databricks", "Databricks")
 typesense = icon("./assets/typesense.svg", "Typesense")
 llms = icon("./assets/llms.svg", "LLMs / SLMs")
-ollama = icon("https://go-skill-icons.vercel.app/api/icons?i=ollama", "Ollama")
+ollama = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ollama/ollama-original.svg", "Ollama")
 go = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg", "Go (Gnark)")
 postgresql = icon("https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg", "SQL / PostgreSQL")
 
@@ -173,27 +173,27 @@ header = """<div align="center">
 # 4. 3-Column Work Experience Table
 work_experience = [
     (
-        "<b>Silver.dev</b><br/><i>Technical Interviewer (Contractor)</i><br/><sub>🗓️ Sep 2026 – Present · Remote</sub>",
+        "<b>Silver.dev</b>: <i>Technical Interviewer (Contractor)</i><br/><sub>🗓️ Sep 2026 – Present · Remote</sub>",
         "<ul><li>Conduct technical interviews for software engineers applying to US-based tech companies, specializing in <b>System Design</b> (scalable architectures, distributed systems, and trade-off analysis).</li></ul>",
         [python, docker, redis, postgresql],
     ),
     (
-        "<b>AutoScheduler.AI</b><br/><i>Machine Learning / AI Engineer</i><br/><sub>🗓️ Jul 2025 – Oct 2026 · Remote</sub>",
+        "<b>AutoScheduler.AI</b>: <i>Machine Learning / AI Engineer</i><br/><sub>🗓️ Jul 2025 – Oct 2026 · Remote</sub>",
         "<ul><li>Designed and implemented production agentic AI workflows with LangChain and LangGraph, including prompting, structured outputs, and context management for a warehouse orchestration platform.</li><li>Built multi-agent components for conversational data retrieval, analysis, and natural language interaction with business data, plus an app-creation agentic platform.</li><li>Developed async Python/FastAPI services and integration layers to connect the assistant with SQL Server, Redis, and Cosmos DB, deployed through Docker and Azure DevOps CI/CD with pytest, Ruff, and static type checking.</li><li>Built an agent behavior evaluation suite with reproducible test cases and error analysis, optimizing accuracy, latency, and cost through retrieval context, model selection, and prompt structure.</li><li>Implemented data visualization and reporting features with Plotly and matplotlib, and designed the relational database schema.</li></ul>",
         [python, fastapi, langchain, langgraph, sqlserver, redis, cosmosdb, docker, azuredevops, pytest, ruff, plotly, matplotlib],
     ),
     (
-        "<b>Mutt Data</b><br/><i>Ssr Data Developer</i><br/><sub>🗓️ Feb 2025 – Jun 2025 · Remote</sub>",
+        "<b>Mutt Data</b>: <i>Ssr Data Developer</i><br/><sub>🗓️ Feb 2025 – Jun 2025 · Remote</sub>",
         "<ul><li>Built ETL pipelines in Google BigQuery to process user engagement data at scale and deliver KPI dashboards for CTR, VTR, completion rate, and time viewed.</li><li>Enriched event data with Typesense and TMDB metadata, using BigQuery table design, CTEs, and window functions for analytics and search.</li><li><a href=\"https://credentials.databricks.com/838212fa-8d2c-4e5d-b146-ba2f1af0e39d#acc.uF1sAh5D\">Earned the Databricks Certified Data Engineer Associate certification.</a></li></ul>",
         [python, bigquery, gcp, databricks, postgresql, docker, typesense],
     ),
     (
-        "<b>Composable Finance</b><br/><i>Cryptography Consultant</i><br/><sub>🗓️ Apr 2023 – Jul 2024 · Remote</sub>",
+        "<b>Composable Finance</b>: <i>Cryptography Consultant</i><br/><sub>🗓️ Apr 2023 – Jul 2024 · Remote</sub>",
         "<ul><li>Worked on financial transaction infrastructure, implementing ED-25519 signature verification with Zero Knowledge (ZK) over Gnark.</li><li>Developed a solution to optimize transactions using graph algorithms and Python.</li></ul>",
         [go, python],
     ),
     (
-        "<b>UBA & UNLaM</b><br/><i>Head Class Assistant (JTP) & ICPC Coach</i><br/><sub>🗓️ Mar 2020 – Present · Hybrid</sub>",
+        "<b>UBA & UNLaM</b>: <i>Head Class Assistant (JTP) & ICPC Coach</i><br/><sub>🗓️ Mar 2020 – Present · Hybrid</sub>",
         "<ul><li><b>UBA (2025–Present):</b> Led Algorithms & Data Structures practical sessions and designed midterm exams for 200+ students.</li><li><b>UNLaM (2020–Present):</b> Taught competitive programming on Saturdays using C++, Python, and Kotlin; coached 19 university teams competing in the Argentina Programming Tournament (TAP, 2022–2026).</li></ul>",
         [cpp, python, kotlin],
     ),
@@ -209,7 +209,7 @@ text += '<tr> <th width="24%" align="left"> Role & Place </th> <th width="52%" a
 text += "</thead>\n"
 text += "<tbody>\n"
 for place, desc, tags in work_experience:
-    text += f'<tr> <td width="24%"> {place} </td> <td width="52%"> {desc} </td> <td width="24%" align="center"> {" ".join(tags)} </td> </tr>\n'
+    text += f'<tr> <td width="24%"> {place} </td> <td width="52%"> {desc} </td> <td width="24%" align="center"> {"".join(tags)} </td> </tr>\n'
 text += "</tbody>\n"
 text += "</table>\n"
 text += "</details>\n\n"
@@ -325,7 +325,7 @@ for title, items in sections.items():
     text += f'<summary><h2 style="display: inline-block; margin: 0;"> {title} </h2></summary>\n'
     text += '<table width="100%" style="width: 100%; display: table;">\n'
     for name, link, subtitle, tags in items:
-        text += f'<tr> <td width="70%"> <a href="{link}"><b>{name}</b></a><br/><sub>{subtitle}</sub> </td> <td width="30%" align="center"> {" ".join(tags)} </td> </tr>\n'
+        text += f'<tr> <td width="70%"> <a href="{link}"><b>{name}</b></a><br/><sub>{subtitle}</sub> </td> <td width="30%" align="center"> {"".join(tags)} </td> </tr>\n'
     text += "</table>\n"
     text += "</details>\n\n"
 
