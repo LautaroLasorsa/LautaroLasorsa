@@ -178,7 +178,7 @@ work_experience = [
         [python, docker, redis, postgresql],
     ),
     (
-        "<b>AutoScheduler.AI</b>: <i>Machine Learning / AI Engineer</i><br/><sub>🗓️ Jul 2025 – Oct 2026 · Remote</sub>",
+        "<b>AutoScheduler.AI</b>: <i>Machine Learning / AI Engineer</i><br/><sub>🗓️ Jul 2025 – Nov 2026 · Remote</sub>",
         "<ul><li>Designed and implemented production agentic AI workflows with LangChain and LangGraph, including prompting, structured outputs, and context management for a warehouse orchestration platform.</li><li>Built multi-agent components for conversational data retrieval, analysis, and natural language interaction with business data, plus an app-creation agentic platform.</li><li>Developed async Python/FastAPI services and integration layers to connect the assistant with SQL Server, Redis, and Cosmos DB, deployed through Docker and Azure DevOps CI/CD with pytest, Ruff, and static type checking.</li><li>Built an agent behavior evaluation suite with reproducible test cases and error analysis, optimizing accuracy, latency, and cost through retrieval context, model selection, and prompt structure.</li><li>Implemented data visualization and reporting features with Plotly and matplotlib, and designed the relational database schema.</li></ul>",
         [python, fastapi, langchain, langgraph, sqlserver, redis, cosmosdb, docker, azuredevops, pytest, ruff, plotly, matplotlib],
     ),
