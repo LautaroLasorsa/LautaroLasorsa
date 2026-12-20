@@ -74,6 +74,13 @@
 </details>
 
 <details open>
+<summary><h2 style="display: inline-block; margin: 0;"> ✍️ Technical Writing </h2></summary>
+<table width="100%" style="width: 100%; display: table;">
+<tr> <td> <a href="./writing/"><b>All posts &amp; notes in <code>writing/</code></b></a><br/><sub>Production AI/backend war stories, architecture notes, and research summaries</sub> </td> </tr>
+</table>
+</details>
+
+<details open>
 <summary><h2 style="display: inline-block; margin: 0;"> 🏆 Competitive Programming </h2></summary>
 <table width="100%" style="width: 100%; display: table;">
 <tr> <td width="70%"> <a href="https://github.com/LautaroLasorsa/competitive-programming-suite"><b>Usefull competitive programming commands</b></a><br/><sub>Reusable CLI commands, setup scripts, and template toolkit for competitive programming contests</sub> </td> <td width="30%" align="center"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="38" alt="C++" title="C++"/><img src="https://skillicons.dev/icons?i=py" height="38" alt="Python" title="Python"/><img src="https://skillicons.dev/icons?i=bash" height="38" alt="Bash" title="Bash"/> </td> </tr>

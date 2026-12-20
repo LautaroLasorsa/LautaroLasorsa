@@ -214,6 +214,14 @@ text += "</tbody>\n"
 text += "</table>\n"
 text += "</details>\n\n"
 
+# 4b. Technical Writing
+text += "<details open>\n"
+text += '<summary><h2 style="display: inline-block; margin: 0;"> ✍️ Technical Writing </h2></summary>\n'
+text += '<table width="100%" style="width: 100%; display: table;">\n'
+text += '<tr> <td> <a href="./writing/"><b>All posts &amp; notes in <code>writing/</code></b></a><br/><sub>Production AI/backend war stories, architecture notes, and research summaries</sub> </td> </tr>\n'
+text += "</table>\n"
+text += "</details>\n\n"
+
 
 # 5. Project Sections with Subtitles
 sections = {}
